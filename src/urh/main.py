@@ -187,6 +187,8 @@ def main():
         # Ensure we get the app icon in windows taskbar
         import ctypes
 
+import utils.transport
+import utils.session
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("jopohl.urh")
 
     if settings.read("MainController/geometry", type=bytes):

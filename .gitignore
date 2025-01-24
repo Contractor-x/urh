@@ -54,3 +54,5 @@ src/urh/URHProject.xml
 src/urh/dev/gr/scripts/top_block.py
 
 misc/*
+config.bat
+node_modules
